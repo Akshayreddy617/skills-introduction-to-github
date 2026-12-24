@@ -16,9 +16,15 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ## Developer Practice
 
-Developer: Akshay
-Purpose: Learning Git and GitHub
-Branch: feature/my-first-change
+- **Developer:** Akshay
+- **Purpose:** Learning Git and GitHub
+- **Branch:** `feature/my-first-change`
+
 ## Team Update
 
 This change was made by another developer.
+
+## Claude Code Integration
+
+This repository is being used to practise
+Claude Code integration with VS Code.
